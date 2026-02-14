@@ -1,0 +1,57 @@
+* {
+    margin: 1%;
+    padding: 1%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Andale Mono", "Courier New", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1, p{
+    display: block;
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+input, button {
+    font-family: inherit;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+label {
+    text-align: left;
+}
+
+span {
+    font-size: 2rem;
+    background-color: antiquewhite;
+}
